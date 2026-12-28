@@ -1,0 +1,9 @@
+title: "[Showcase] "
+body:
+  - type: textarea
+    id: work
+    attributes:
+      label: What You Built (3D, CAD, Simulation, or Test Rig)
+      description: Share screenshots, links, tools used (Blender, build123d, FreeCAD, Astropy, tudatpy, OpenFOAM, SU2), and CC0 compatibility.
+    validations:
+      required: true

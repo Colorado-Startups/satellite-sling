@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feature or improvement idea (Project Board / Discussions)
+    url: https://github.com/Colorado-Startups/satellite-sling/discussions
+    about: Post new architecture ideas, research papers, or 3D showcases in Discussions. Issues track bounded bugs, fact checks, and quick fixes only.
+  - name: Report a security problem privately
+    url: https://github.com/Colorado-Startups/satellite-sling/security/advisories/new
+    about: Use private vulnerability reporting for suspected leaks or security vulnerabilities.

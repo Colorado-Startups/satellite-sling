@@ -1,0 +1,18 @@
+name: Quick Fix
+description: A small, bounded fix or automation improvement (not a multi-week feature).
+labels: ["tooling", "good first issue"]
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Bounded Scope
+      description: Name the exact file(s) and single fix needed.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Check
+      description: Command or check that proves completion.
+    validations:
+      required: true

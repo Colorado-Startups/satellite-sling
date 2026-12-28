@@ -1,0 +1,21 @@
+{
+  "$comment": "Allowlisted commands for .github/workflows/cloud-test.yml. Cloud first, local small.",
+  "version": 1,
+  "scripts": {
+    "selftests": {
+      "$comment": "All deterministic PR #9 gate self-tests and repository integrity check.",
+      "before": [
+        ["python3", "04_tools/voice_lint.py", "--self-test"],
+        ["python3", "04_tools/check_repo_integrity.py", "--self-test"],
+        ["python3", "04_tools/check_repo_integrity.py"],
+        ["bash", ".claude/hooks/pm-check-voice.sh", "--self-test"],
+        ["bash", ".claude/hooks/pm-guard-bypass.sh", "--self-test"]
+      ],
+      "run": ["bash", ".githooks/pre-commit", "--self-test"]
+    },
+    "integrity": {
+      "$comment": "Check required files, optional challenge headers, provenance schema, two-line footer, and #001970 navy ink floor.",
+      "run": ["python3", "04_tools/check_repo_integrity.py"]
+    }
+  }
+}

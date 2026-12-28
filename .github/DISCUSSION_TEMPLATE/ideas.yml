@@ -1,0 +1,21 @@
+title: "[Idea] "
+labels: []
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Architecture or Feature Idea
+      description: Describe the idea and which tier (Suborbital Test Sling, Mountain Orbital Mass Driver, Orbital Skyhook Catcher) or challenge (CH-01 to CH-10) it serves.
+    validations:
+      required: true
+  - type: dropdown
+    id: clock
+    attributes:
+      label: Which Clock?
+      options:
+        - "Clock 1: Operating today (2026)"
+        - "Clock 2: Piloting or standing up (2026-2028)"
+        - "Clock 3a: 2030s to 2040s orbital mass driver horizon"
+        - "Clock 3b: 15 to 20+ year skyhook and megastructure horizon"
+    validations:
+      required: true
