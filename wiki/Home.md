@@ -1,19 +1,21 @@
 # Satellite Sling Wiki
 
-Welcome to the community wiki for **Satellite Sling**, the open-source joint project of **[Fluxon Ridge](https://github.com/Colorado-Startups/fluxon-ridge)**.
+Welcome to the community wiki for **Satellite Sling**, the open-source propellantless launch project of **[Fluxon Ridge](https://github.com/Colorado-Startups/fluxon-ridge)** *(formerly Space Peak)*.
 
 ## Navigation
 
 - [Vision and Roadmap](Vision-and-Roadmap)
-- [Form Factors](Form-Factors)
+- [Three Architecture Tiers](Form-Factors)
+- [Global Research Atlas](Global-Research-Atlas)
 - [Engineering Challenges](Engineering-Challenges)
 - [Contributing and Gates](Contributing-and-Gates)
 
 ## Quick links
 
-- [Project Board](https://github.com/orgs/Colorado-Startups/projects/72)
-- [Discussions](https://github.com/Colorado-Startups/satellite-sling/discussions)
-- [Starter Issues](https://github.com/Colorado-Startups/satellite-sling/issues)
+- [Project Board #72](https://github.com/orgs/Colorado-Startups/projects/72)
+- [Discussions (`#1`-`#4`)](https://github.com/Colorado-Startups/satellite-sling/discussions)
+- [Bounded Issues (off-board)](https://github.com/Colorado-Startups/satellite-sling/issues)
+- [Fluxon Ridge Claims Register](https://github.com/Colorado-Startups/fluxon-ridge/blob/main/02_substance/claims_register.md)
 
 ---
 

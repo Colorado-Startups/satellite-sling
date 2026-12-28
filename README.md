@@ -1,60 +1,67 @@
 # Satellite Sling
 
-Open-source community Satellite Sling blueprints: superconducting electromagnetic mass drivers for orbital cargo launch across 3 tiers (Bench Demonstrator, Suborbital Test Track, Orbital Mass Driver).
+**An open-source community blueprint from [Fluxon Ridge](https://github.com/Colorado-Startups/fluxon-ridge) *(formerly Space Peak)* designing propellantless and ultra-low-fuel launch across three modular tiers: Suborbital Test Sling, Mountain Orbital Mass Driver, and Orbital Skyhook Catcher.**
 
-Home region: **[Fluxon Ridge](https://github.com/Colorado-Startups/fluxon-ridge)** *(formerly Space Peak)*.
+Satellite Sling invites aerospace engineers, physicists, CAD builders, astrodynamics programmers, and 3D artists to model how electrical momentum, Earth's eastward rotation, and long-horizon orbital momentum exchange can replace disposable chemical rocket stages for cargo launch.
 
 ```mermaid
 flowchart LR
-  V["01_vision/<br/>5/10/20-Year Research"] --> C["02_challenges/<br/>Physics & Engineering"]
-  C --> H["03_hardware/<br/>Parametric CAD & Sims"]
-  H --> D["05_3d_vision/ & viewer/<br/>3D Vision + Web Explorer"]
-  H --> B["Bench Demonstrator<br/>Open Test Protocol"]
+  T1["Tier 1: Suborbital Test Sling<br/>Clock 1/2 (2026-2028) -> Clock 3a<br/>Evacuated linear EM rail · Mach 3-9 goal<br/>Muzzle seal & high-g payload tests"] --> T2["Tier 2: Mountain Orbital Mass Driver<br/>Clock 3a (2030s-2040s)<br/>~10 mi tunnel · 12k-14k ft muzzle<br/>~200 g / ~8 km/s east + apogee kick"]
+  T2 --> T3["Tier 3: Orbital Skyhook Catcher<br/>Clock 3b (15-20+ yr horizon)<br/>Rotating MXER tether + electrodynamic reboost<br/>Lower muzzle speed · Loop & Ring extensions"]
 ```
 
-## Quick links
+## Live surfaces
 
-| Resource | Link |
-| --- | --- |
-| Project Board (mini-plan cards) | [Open Board](https://github.com/orgs/Colorado-Startups/projects/72) |
-| Discussions (ideas, Q&A, showcases) | [Discussions](https://github.com/Colorado-Startups/satellite-sling/discussions) |
-| Starter Issues (bugs and quick fixes) | [Issues](https://github.com/Colorado-Startups/satellite-sling/issues) |
-| Wiki (mirrored from `wiki/`) | [Wiki](https://github.com/Colorado-Startups/satellite-sling/wiki) |
-| Parent region repository | [Colorado-Startups/fluxon-ridge](https://github.com/Colorado-Startups/fluxon-ridge) |
-
-## Scaling tiers (Three-Clock roadmap)
-
-| Tier | Clock | Role |
+| Surface | Link | What lives there |
 | --- | --- | --- |
-| **Bench Demonstrator** | Clock 1 to 2 | Low-voltage tabletop superconducting/linear-induction test track validating coil timing, telemetry, and sabot release |
-| **Suborbital Test Track** | Clock 2 to 3 | Scaled outdoor test sled validating high-G ruggedized avionics, aerodynamic drag, and acoustic shielding |
-| **Orbital Mass Driver** | Clock 3 | Speculative 2040s+ kilometer-scale superconducting electromagnetic launcher paired with apogee kick circularization |
+| **Project Board** | [Project #72 ("Satellite Sling")](https://github.com/orgs/Colorado-Startups/projects/72) | 12 session-sized mini-plan cards for features and improvements (`Ideas`, `Next`, `Doing`, `Done`) |
+| **GitHub Discussions** | [Discussions](https://github.com/Colorado-Startups/satellite-sling/discussions) | Architecture debates, dated global research watch, Q&A, and CAD/3D showcases (`#1`-`#4`) |
+| **GitHub Issues** | [Issues](https://github.com/Colorado-Startups/satellite-sling/issues) | Bounded bugs, smoke tests, fact corrections, and quick fixes (off-board) |
+| **Wiki** | [Wiki](https://github.com/Colorado-Startups/satellite-sling/wiki) | Onboarding, 3-tier architecture, dated research atlas, and challenge summary |
+| **Preview Explorer** | [colorado-startups.github.io/satellite-sling](https://colorado-startups.github.io/satellite-sling/) | Zero-CDN landing preview (full Three.js 3D explorer queued on Board #72) |
+| **Home Region Repo** | [Colorado-Startups/fluxon-ridge](https://github.com/Colorado-Startups/fluxon-ridge) | Fluxon Ridge *(formerly Space Peak)* doctrine, claims register, and estimates (`Q-01`-`Q-05`) |
 
-Shared software layer: **Open Ballistics & Coil Timing Suite: coupled electromagnetics, hypersonic sea-level/altitude drag, structural G-load, and orbital insertion scripts.**
+## Three Clocks (honesty first)
 
-## Regional anchors
+We keep what operates today strictly separate from what is piloting now and what lives on the 5 to 20+ year horizon.
 
-Colorado Springs and Fountain military-space operations ecosystem (Peterson SFB, Schriever SFB, Cheyenne Mountain SFS, Catalyst Campus) and existing concept work in Colorado-Startups/fluxon-ridge.
-
-## Non-negotiable honesty guardrails
-
-- Tava rule (non-negotiable): Pikes Peak is Tava, sacred to the Ute people. Never depict or propose it as a launcher site or decorative backdrop.
-- Label the orbital system honestly as a speculative venture and physics-engineering thesis, NOT a sited construction proposal.
-- Cross-link existing doctrine, concept brief, claims register, and estimates in Colorado-Startups/fluxon-ridge rather than duplicating conflicting numbers.
-
-## Starter open challenges
-
-| ID | Focus area | Status |
+| Clock | Status | Examples |
 | --- | --- | --- |
-| `CH-01` | Peak pulsed-power storage and superconducting quench protection | Open |
-| `CH-02` | Aerothermal heating and sonic boom mitigation on exit | Open |
-| `CH-03` | Ultra-high-G (1,000+ G goal) ruggedized satellite buses and batteries | Open |
-| `CH-04` | Apogee kick / ion circularization delta-v budget | Open |
-| `CH-05` | Electromagnetic rail/coil wear, alignment tolerances, and siting diligence | Open |
+| **Clock 1: Operating today (2026)** | Running or verified now | Open CAD/sim tools (`build123d`, `FreeCAD`, `Astropy`, `tudatpy`, `OpenFOAM`, `SU2`, `Blender`, `Three.js`), lab EM rails, `15,000 g` guided artillery precedent (`P-05`), Swisspod PuebloPlex vacuum tube |
+| **Clock 2: Piloting or standing up (2026 to 2028)** | Early tests and standards | Subscale linear EM rail specs, vacuum-membrane and plasma-window coupon tests, ruggedized SmallSat subsystem standards |
+| **Clock 3a: 2030s to 2040s horizon** | Speculative orbital cargo goal | Tier 1 Mach 3 to 9 suborbital qualification (respects `Q-02`, `12%` above `100 km` by 2035) and Tier 2 `~10 mi` mountain mass driver + apogee kick (respects `Q-01`, `7%` orbit by 2040) |
+| **Clock 3b: 15 to 20+ year horizon** | Long-horizon orbital infrastructure | Tier 3 rotating MXER skyhook catcher, with Lofstrom Launch Loop and Birch Orbital Ring noted as planet-scale extensions |
 
-## Contributing and licensing
+## Non-negotiable honesty and sacred-land guardrails
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md), and [LICENSING.md](LICENSING.md). Owned docs, specs, CAD, and 3D designs are dedicated under **CC0 1.0**; code is dual-licensed **CC0 1.0 OR 0BSD**.
+- **Cargo-only forever:** `~200 g` sustained acceleration (`P-03`) excludes human passengers.
+- **Circularization reality:** a ground sling alone produces a suborbital ellipse requiring either a small onboard apogee kick thruster (Tier 2) or an orbital momentum-exchange skyhook (Tier 3).
+- **Sacred land rule:** Pikes Peak (**Tavá Kaa-vi**, Sun Mountain, sacred to the Ute people per History Colorado) and Blanca Peak (**Sisnaajini**, sacred to the Navajo per `fluxon-ridge` `S-20`) are never depicted or proposed as launcher sites.
+- **Wilderness and park exclusions:** respect National Park (`S-18`) and federal wilderness designations (`S-03`, `S-09`) documented in `Colorado-Startups/fluxon-ridge`.
+- **Single source of claims:** cross-link `Colorado-Startups/fluxon-ridge` doctrine, claims register, and estimates rather than duplicating conflicting numbers.
+
+## 10 open grand challenges (queued on Board #72)
+
+| ID | Challenge | Target Tier |
+| --- | --- | --- |
+| `CH-01` | High-g hardened satellites and avionics (`~200 g` to `1,000+ g`) | Tier 1 & Tier 2 |
+| `CH-02` | Vacuum muzzle seal and plasma window scaling | Tier 1 & Tier 2 |
+| `CH-03` | Hypersonic aeroshell heating and sabot separation (`~Mach 25` exit) | Tier 2 |
+| `CH-04` | GW-scale pulsed power and superconducting linear motors | Tier 1 & Tier 2 |
+| `CH-05` | Orbital circularization and apogee kick delta-v budget | Tier 2 |
+| `CH-06` | Orbital skyhook MXER tether dynamics and electrodynamic reboost | Tier 3 |
+| `CH-07` | Reliability nines, abort safety, and FAA Part 450/420 path | All Tiers |
+| `CH-08` | Acoustic sonic boom corridors and airspace safety | Tier 1 & Tier 2 |
+| `CH-09` | Siting geology, coastal-first proving path, and sacred-land exclusions | Tier 2 |
+| `CH-10` | Open CFD/astrodynamics bridge and subscale testbed | All Tiers |
+
+## How to join in
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md), and [`00_project_system/MASTER_PLAN.md`](00_project_system/MASTER_PLAN.md) before opening your first pull request.
+
+## Licensing
+
+Everything owned by Colorado Startups in this repository is dedicated to the public domain under **CC0 1.0** (`LICENSE`). Code is dual-licensed **CC0 1.0 OR 0BSD**. Third-party exceptions are tracked in [LICENSING.md](LICENSING.md).
 
 ---
 

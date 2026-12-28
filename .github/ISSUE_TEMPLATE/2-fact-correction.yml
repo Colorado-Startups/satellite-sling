@@ -1,0 +1,25 @@
+name: Fact Correction
+description: Flag a wrong, stale, or unsourced physics claim, launch status, or Three-Clock label.
+labels: ["fact-correction"]
+body:
+  - type: input
+    id: file_path
+    attributes:
+      label: File Path or URL
+      placeholder: 01_vision/research_atlas.md
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Current Claim vs Verified Source
+      description: Quote the stale or wrong claim and link the current dated primary source.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Check
+      description: What accurate wording and Three-Clock label should replace it.
+    validations:
+      required: true
