@@ -4,14 +4,14 @@
 
 ```mermaid
 flowchart LR
-  BOARD["Project Board #72<br/>12 core 3-Tier cards<br/>(+8 bootstrap drafts)"] --> PR["Branch + Signed Commit<br/>CI + Pinned-SHA Review"]
-  ISSUES["GitHub Issues (Off-Board)<br/>#5-#8, #10 bounded fixes"] --> PR
+  BOARD["Project Board #72<br/>12 active 3-Tier cards<br/>(8 bootstrap drafts archived)"] --> PR["Branch + Signed Commit<br/>CI + Pinned-SHA Review"]
+  ISSUES["GitHub Issues (Off-Board)<br/>#5-#8 open quick fixes"] --> PR
   PR --> DONE["Merged to main<br/>Pages + Wiki mirror"]
 ```
 
 ## Active queue ([Project Board #72](https://github.com/orgs/Colorado-Startups/projects/72))
 
-Live board holds `20` items total: the `12` core 3-Tier cards below plus `8` earlier bootstrap draft cards (consolidate duplicates in a follow-up board pass).
+Live board holds `12` active core 3-Tier mini-plan cards (`8` earlier bootstrap draft cards archived).
 
 - **1 Done (`P0`):** Foundation, Governance, CC0 1.0 Licensing, Bastion CI & Planning Blueprint
 - **4 Next (`P1`):** Three-Clock Vision & 10 Grand Challenges (`CH-01..CH-10`) Spec Pack; Stdlib Orbital Trajectory & Maglev Pulsed-Power Simulators; Parametric `build123d` Mechanical CAD Starter Pack (`0.14.0`); Interactive 3-Tier Three.js 3D Explorer (Vendored MIT Three.js `0.170.0`)
@@ -27,8 +27,6 @@ Live board holds `20` items total: the `12` core 3-Tier cards below plus `8` ear
 | [#6](https://github.com/Colorado-Startups/satellite-sling/issues/6) | Cloud CI smoke test for `Astropy`/`tudatpy` trajectory validation against stdlib baseline | `tooling`, `simulation`, `good first issue`, `P2` |
 | [#7](https://github.com/Colorado-Startups/satellite-sling/issues/7) | Re-verify 2027 status of SpinLaunch, Green Launch, Longshot Space, and PuebloPlex Swisspod tests | `fact-correction`, `good first issue`, `P2` |
 | [#8](https://github.com/Colorado-Startups/satellite-sling/issues/8) | Add automated WCAG 2.2 AA, navy-ink floor, and zero-console-error check in `pages.yml` | `viewer`, `accessibility`, `tooling`, `P2` |
-| [#10](https://github.com/Colorado-Startups/satellite-sling/issues/10) | Bootstrap GitHub Wiki first page once in the web UI so `wiki.yml` sync activates | none |
-| [#12](https://github.com/Colorado-Startups/satellite-sling/issues/12) | Enable GitHub Pages (Actions source) once `viewer/` PR merges (API enabled; closes with PR `#9` deploy) | none |
 
 ## Seeded GitHub Discussions
 
@@ -42,4 +40,5 @@ Live board holds `20` items total: the `12` core 3-Tier cards below plus `8` ear
 | Date | Milestone | Outcome |
 | --- | --- | --- |
 | `2026-12-27` | Repository bootstrap (`09101b2`) | Public `Colorado-Startups/satellite-sling` created; Ruleset `#30667330` active; Board `#72` & Discussions `#1`-`#4` created |
-| `2026-12-27` | Planning Blueprint & CI Fix (`PR #9`) | Added `.github/dependabot.yml`, `cloud-test.yml`/`.json`, `pages.yml`, `check_repo_integrity.py` (closes `#11`), `ISSUE_TEMPLATE/`, `DISCUSSION_TEMPLATE/`, stub `viewer/index.html`, `MASTER_PLAN.md`, `tasks.md`, `task_protocol.md`, aligned 3-Tier architecture + `CH-01..CH-10`, populated Board `#72` (12 core 3-Tier cards) and Issues `#5`-`#8`; enabled Pages (`#12`) |
+| `2026-12-27` | Planning Blueprint & CI Fix (`PR #9`, `fb85587`) | Added `.github/dependabot.yml`, `cloud-test.yml`/`.json`, `pages.yml`, `check_repo_integrity.py` (closed `#11`), `ISSUE_TEMPLATE/`, `DISCUSSION_TEMPLATE/`, stub `viewer/index.html`, `MASTER_PLAN.md`, `tasks.md`, `task_protocol.md`, aligned 3-Tier architecture + `CH-01..CH-10`; Pages live (`HTTP 200`, closed `#12`); Wiki mirrored (`44c1fece`, closed `#10`); `8` bootstrap drafts archived on Board `#72` |
+| `2026-12-27` | Fluxon Ridge Cross-Link (`fluxon-ridge#321`, `2e356c8`) | Linked `Colorado-Startups/satellite-sling` and Board `#72` in `fluxon-ridge` `README.md`, updated `fluxon-ridge.wiki.git`, added `3` Board `#11` cards, Discussions `#322`-`#324`, and Issues `#325`-`#328` (auto-added to Board `#11`) |
