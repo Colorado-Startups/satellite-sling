@@ -3,7 +3,7 @@
   "version": 1,
   "scripts": {
     "selftests": {
-      "$comment": "All deterministic PR #1 gate self-tests and repository integrity check.",
+      "$comment": "All deterministic PR #9 gate self-tests and repository integrity check.",
       "before": [
         ["python3", "04_tools/voice_lint.py", "--self-test"],
         ["python3", "04_tools/check_repo_integrity.py", "--self-test"],

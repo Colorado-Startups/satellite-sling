@@ -14,7 +14,7 @@ flowchart LR
 
 | Surface | Link | What lives there |
 | --- | --- | --- |
-| **Project Board** | [Project #72 ("Satellite Sling")](https://github.com/orgs/Colorado-Startups/projects/72) | 12 session-sized mini-plan cards for features and improvements (`Ideas`, `Next`, `Doing`, `Done`) |
+| **Project Board** | [Project #72 ("Satellite Sling")](https://github.com/orgs/Colorado-Startups/projects/72) | Session-sized mini-plan cards for features and improvements (`Ideas`, `Next`, `Doing`, `Done`) |
 | **GitHub Discussions** | [Discussions](https://github.com/Colorado-Startups/satellite-sling/discussions) | Architecture debates, dated global research watch, Q&A, and CAD/3D showcases (`#1`-`#4`) |
 | **GitHub Issues** | [Issues](https://github.com/Colorado-Startups/satellite-sling/issues) | Bounded bugs, smoke tests, fact corrections, and quick fixes (off-board) |
 | **Wiki** | [Wiki](https://github.com/Colorado-Startups/satellite-sling/wiki) | Onboarding, 3-tier architecture, dated research atlas, and challenge summary |
