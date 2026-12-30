@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "asset": "05_3d_vision/blender/generate_sling_scenes.py",
+      "tool": "Blender 4.x Python (procedural)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original procedural 3-tier geometry script for Colorado-Startups/satellite-sling using #001970 navy floor palette and generic abstract terrain only (no sacred peaks depicted)."
+    },
+    {
+      "asset": "03_hardware/mechanical_cad/sling_assemblies.py",
+      "tool": "build123d (parametric CAD-as-code)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original parametric mechanical envelopes for modular EM rail section, sabot/aeroshell sled, suborbital test sling, mountain mass driver module, and skyhook catcher node."
+    },
+    {
+      "asset": "03_hardware/astrodynamics/orbital_and_maglev_sim.py",
+      "tool": "Python 3 stdlib (physics verifier)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original stdlib orbital ellipse, Earth rotation, pulsed power, and skyhook catch-speed delta-v verifier aligned to MASTER_PLAN.md."
+    }
+  ]
+}

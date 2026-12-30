@@ -21,6 +21,11 @@ jobs:
         python3 04_tools/voice_lint.py --self-test
         python3 04_tools/check_repo_integrity.py --self-test
         python3 04_tools/check_repo_integrity.py
+        python3 -m py_compile 03_hardware/mechanical_cad/sling_assemblies.py 03_hardware/astrodynamics/orbital_and_maglev_sim.py 05_3d_vision/blender/generate_sling_scenes.py
+        python3 03_hardware/mechanical_cad/sling_assemblies.py --dry-run
+        python3 03_hardware/astrodynamics/orbital_and_maglev_sim.py --self-test
+        python3 03_hardware/astrodynamics/orbital_and_maglev_sim.py --dry-run
+        python3 05_3d_vision/blender/generate_sling_scenes.py --dry-run
         bash .claude/hooks/ss-check-voice.sh --self-test
         bash .claude/hooks/ss-guard-bypass.sh --self-test
         bash .githooks/pre-commit --self-test
