@@ -1,6 +1,6 @@
 # Satellite Sling
 
-**An open-source community blueprint from [Fluxon Ridge](https://github.com/Colorado-Startups/fluxon-ridge) *(formerly Space Peak)* designing propellantless and ultra-low-fuel launch across three modular tiers: Suborbital Test Sling, Mountain Orbital Mass Driver, and Orbital Skyhook Catcher.**
+**An open-source community blueprint from [Fluxon Ridge](https://github.com/Colorado-Startups/fluxon-ridge) designing propellantless and ultra-low-fuel launch across three modular tiers: Suborbital Test Sling, Mountain Orbital Mass Driver, and Orbital Skyhook Catcher.**
 
 Satellite Sling invites aerospace engineers, physicists, CAD builders, astrodynamics programmers, and 3D artists to model how electrical momentum, Earth's eastward rotation, and long-horizon orbital momentum exchange can replace disposable chemical rocket stages for cargo launch.
 
@@ -19,7 +19,7 @@ flowchart LR
 | **GitHub Issues** | [Issues](https://github.com/Colorado-Startups/satellite-sling/issues) | Bounded bugs, smoke tests, fact corrections, and quick fixes (off-board) |
 | **Wiki** | [Wiki](https://github.com/Colorado-Startups/satellite-sling/wiki) | Onboarding, 3-tier architecture, dated research atlas, and challenge summary |
 | **Preview Explorer** | [colorado-startups.github.io/satellite-sling](https://colorado-startups.github.io/satellite-sling/) | Zero-CDN landing preview (full Three.js 3D explorer queued on Board #72) |
-| **Home Region Repo** | [Colorado-Startups/fluxon-ridge](https://github.com/Colorado-Startups/fluxon-ridge) | Fluxon Ridge *(formerly Space Peak)* doctrine, claims register, and estimates (`Q-01`-`Q-05`) |
+| **Home Region Repo** | [Colorado-Startups/fluxon-ridge](https://github.com/Colorado-Startups/fluxon-ridge) | Fluxon Ridge ([`fluxon-ridge.coloradostartups.org`](https://fluxon-ridge.coloradostartups.org)) doctrine, claims register, and estimates (`Q-01`-`Q-05`) |
 
 ## Three Clocks (honesty first)
 
