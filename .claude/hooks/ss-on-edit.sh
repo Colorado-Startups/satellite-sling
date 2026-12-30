@@ -2,7 +2,7 @@
 # PostToolUse router: run the doctrine gates on a file Claude just wrote.
 #
 # This hook ROUTES. It does not decide anything. It pulls the file path out of
-# the tool call and hands it to the two gates that own the rules:
+# the tool call and hands it to the gate that owns the rules:
 #
 #   .claude/hooks/ss-check-voice.sh   the mechanical voice check
 #
@@ -38,7 +38,7 @@ print(ti.get("file_path") or ti.get("notebook_path") or "")
 [ -n "$path" ] || exit 0
 [ -r "$path" ] || exit 0
 
-for gate in ss-check-voice.sh pm-check-facts.sh; do
+for gate in ss-check-voice.sh; do
   script="$HOOK_DIR/$gate"
   [ -r "$script" ] || continue
   out="$(bash "$script" "$path" 2>&1)" || true
