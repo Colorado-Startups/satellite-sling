@@ -4,7 +4,7 @@
 # This hook ROUTES. It does not decide anything. It pulls the file path out of
 # the tool call and hands it to the two gates that own the rules:
 #
-#   .claude/hooks/pm-check-voice.sh   the mechanical voice check
+#   .claude/hooks/ss-check-voice.sh   the mechanical voice check
 #
 # Keeping the rules out of here is deliberate. A hook that carries the rules
 # inside itself cannot be reused by the pre-commit hook or by CI, cannot be
@@ -38,7 +38,7 @@ print(ti.get("file_path") or ti.get("notebook_path") or "")
 [ -n "$path" ] || exit 0
 [ -r "$path" ] || exit 0
 
-for gate in pm-check-voice.sh pm-check-facts.sh; do
+for gate in ss-check-voice.sh pm-check-facts.sh; do
   script="$HOOK_DIR/$gate"
   [ -r "$script" ] || continue
   out="$(bash "$script" "$path" 2>&1)" || true

@@ -43,7 +43,7 @@ Canonical guide for AI coding agents and automated contributors working in `Colo
 | --- | --- |
 | Voice lint self-test | `python3 04_tools/voice_lint.py --self-test` |
 | Integrity, ink-floor & footer check | `python3 04_tools/check_repo_integrity.py --self-test && python3 04_tools/check_repo_integrity.py` |
-| Voice hook self-test | `bash .claude/hooks/pm-check-voice.sh --self-test` |
-| Bypass guard self-test | `bash .claude/hooks/pm-guard-bypass.sh --self-test` |
+| Voice hook self-test | `bash .claude/hooks/ss-check-voice.sh --self-test` |
+| Bypass guard self-test | `bash .claude/hooks/ss-guard-bypass.sh --self-test` |
 | Pre-commit self-test | `bash .githooks/pre-commit --self-test` |
 | Cloud jobs | `gh workflow run cloud-test.yml --ref <branch> -f script=<name>` |
