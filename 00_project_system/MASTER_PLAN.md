@@ -1,7 +1,7 @@
 # Satellite Sling Master Plan
 
 - **Initialized:** `2026-12-27` (architecture aligned to the approved 3-Tier Hybrid plan)
-- **Home Region:** [Fluxon Ridge](https://github.com/Colorado-Startups/fluxon-ridge) *(formerly Space Peak; Mesa Ridge and Austin Bluffs corridor)*
+- **Home Region:** [Fluxon Ridge](https://github.com/Colorado-Startups/fluxon-ridge) (Mesa Ridge and Austin Bluffs corridor; live hub [`fluxon-ridge.coloradostartups.org`](https://fluxon-ridge.coloradostartups.org))
 - **Project Board:** [Project #72 ("Satellite Sling")](https://github.com/orgs/Colorado-Startups/projects/72)
 - **Licensing:** `CC0 1.0` (docs, specs, CAD, 3D) and `CC0 1.0 OR 0BSD` (code)
 - **Spend cap:** `$0` (free tiers and open-source tools only; paid Meshy APIs deferred)

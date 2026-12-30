@@ -1,6 +1,6 @@
 # Satellite Sling Wiki
 
-Welcome to the community wiki for **Satellite Sling**, the open-source propellantless launch project of **[Fluxon Ridge](https://github.com/Colorado-Startups/fluxon-ridge)** *(formerly Space Peak)*.
+Welcome to the community wiki for **Satellite Sling**, the open-source propellantless launch project of **[Fluxon Ridge](https://github.com/Colorado-Startups/fluxon-ridge)** ([`fluxon-ridge.coloradostartups.org`](https://fluxon-ridge.coloradostartups.org)).
 
 ## Navigation
 
