@@ -124,7 +124,7 @@ const raycaster = new THREE.Raycaster();
 const pointer = new THREE.Vector2();
 
 let currentTier = "suborbital";
-let selectedSubsystem = "coils";
+let selectedSubsystem = null;
 let explodeFactor = 0.16;
 let pulsesOn = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 let animatedPulses = [];
@@ -357,7 +357,7 @@ function buildMountain() {
   const slopeAngle = Math.atan2(1.45 - (-1.25), 2.4 - (-4.8));
   const tunnelLen = 7.7;
   const tunnelGeo = new THREE.CylinderGeometry(0.4, 0.4, tunnelLen, 28);
-  tunnelGeo.rotateZ(Math.PI / 2 - slopeAngle);
+  tunnelGeo.rotateZ(slopeAngle - Math.PI / 2);
   const tunnel = new THREE.Mesh(tunnelGeo, makeTubeMat());
   tunnel.position.set(-1.2, 0.16, 0.18);
   rootGroup.add(tagPart(tunnel, "muzzle", new THREE.Vector3(-0.15, 0.75, 0.65), PALETTE.alpenglow));

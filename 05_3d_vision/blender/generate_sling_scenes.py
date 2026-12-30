@@ -140,10 +140,10 @@ def build_blender_scenes(out_dir: Path) -> list[str]:
             ridge = bpy.context.active_object
             ridge.scale = (14.0, 24.0, 4.5)
             ridge.data.materials.append(navy)
-            bpy.ops.mesh.primitive_cylinder_add(radius=0.75, depth=22.0, location=(0.0, 0.0, 4.8), rotation=(math.pi / 2.0 - 0.35, 0.0, 0.0))
+            bpy.ops.mesh.primitive_cylinder_add(radius=0.75, depth=22.0, location=(0.0, 0.0, 4.8), rotation=(0.35 - math.pi / 2.0, 0.0, 0.0))
             bore = bpy.context.active_object
             bore.data.materials.append(violet)
-            bpy.ops.mesh.primitive_torus_add(major_radius=1.0, minor_radius=0.18, location=(0.0, 10.2, 8.4), rotation=(math.pi / 2.0 - 0.35, 0.0, 0.0))
+            bpy.ops.mesh.primitive_torus_add(major_radius=1.0, minor_radius=0.18, location=(0.0, 10.2, 8.4), rotation=(0.35 - math.pi / 2.0, 0.0, 0.0))
             bpy.context.active_object.data.materials.append(alpen)
 
         else:
