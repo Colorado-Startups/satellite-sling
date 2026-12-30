@@ -29,8 +29,8 @@
       "Bash(gh run view:*)",
       "Bash(python3 04_tools/voice_lint.py:*)",
       "Bash(python3 04_tools/check_repo_integrity.py:*)",
-      "Bash(bash .claude/hooks/pm-check-voice.sh:*)",
-      "Bash(bash .claude/hooks/pm-guard-bypass.sh:*)"
+      "Bash(bash .claude/hooks/ss-check-voice.sh:*)",
+      "Bash(bash .claude/hooks/ss-guard-bypass.sh:*)"
     ],
     "deny": [
       "Read(./.env)",
@@ -49,7 +49,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/pm-guard-bypass.sh\""
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/ss-guard-bypass.sh\""
           }
         ]
       }
@@ -60,7 +60,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/pm-on-edit.sh\""
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/ss-on-edit.sh\""
           }
         ]
       }

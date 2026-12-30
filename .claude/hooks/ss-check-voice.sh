@@ -5,7 +5,7 @@
 # sites, as actually wired:
 #
 #   1. The Claude Code harness, on every Write or Edit, via the PostToolUse
-#      entry in .claude/settings.json, which routes through pm-on-edit.sh.
+#      entry in .claude/settings.json, which routes through ss-on-edit.sh.
 #      FIRES automatically.
 #   2. .githooks/pre-commit, on staged files. FIRES on every commit, once the
 #      clone has run `git config core.hooksPath .githooks`.
@@ -23,8 +23,8 @@
 # produced byte-identical findings on the same files and line numbers.
 #
 # Usage:
-#   bash pm-check-voice.sh FILE [FILE ...]
-#   bash pm-check-voice.sh --self-test
+#   bash ss-check-voice.sh FILE [FILE ...]
+#   bash ss-check-voice.sh --self-test
 #
 # Exit codes:
 #   0  no FAIL finding: clean, warnings only, or the check could not run.
@@ -103,11 +103,11 @@ run_check() {
   # as "verified and red", and a missing interpreter should never look like a
   # doctrine violation.
   if ! command -v python3 >/dev/null 2>&1; then
-    echo "pm-check-voice: python3 not found; skipping the voice check." >&2
+    echo "ss-check-voice: python3 not found; skipping the voice check." >&2
     return 0
   fi
   if [ ! -r "$LINT" ]; then
-    echo "pm-check-voice: $LINT not found or unreadable; skipping." >&2
+    echo "ss-check-voice: $LINT not found or unreadable; skipping." >&2
     return 0
   fi
 
@@ -129,7 +129,7 @@ run_check() {
   status=$?
 
   if [ "$status" -eq 2 ]; then
-    echo "pm-check-voice: voice_lint.py could not read a file; skipping." >&2
+    echo "ss-check-voice: voice_lint.py could not read a file; skipping." >&2
     echo "$output" >&2
     return 0
   fi
@@ -149,7 +149,7 @@ run_check() {
     return 1
   fi
   # Non-zero with no FAIL finding is a crash, not a verdict. Fail open, loudly.
-  echo "pm-check-voice: voice_lint.py exited $status without a FAIL finding;" \
+  echo "ss-check-voice: voice_lint.py exited $status without a FAIL finding;" \
        "could not verify, skipping." >&2
   return 0
 }

@@ -7,7 +7,7 @@
 #
 #   BLOCK on any FAIL finding from the voice lint.
 #     This hook routes; it does not grade. voice_lint.py decides every grade,
-#     and pm-check-voice.sh exits 1 only when the lint printed a FAIL. This
+#     and ss-check-voice.sh exits 1 only when the lint printed a FAIL. This
 #     hook blocks on that exit code and names no check, so a regrade upstream
 #     needs no edit here. As of 2026-10-08 the FAIL checks are em-dash and
 #     spaced-en-dash: literal character tests with no false positives.
@@ -50,12 +50,12 @@ set -uo pipefail
 # --------------------------------------------------------------- self-test --
 # Each case commits one seeded file in its own throwaway repository. That
 # repository holds copies of the four files the voice gate runs on: this hook,
-# pm-check-voice.sh, voice_lint.py and voice_exempt.txt. So the test drives the
+# ss-check-voice.sh, voice_lint.py and voice_exempt.txt. So the test drives the
 # real chain through a real `git commit`, and asserts the exit status and the
 # finding name the commit printed.
 #
 # It ships with the hook because a test kept in a scratch directory is not a
-# test; the header of .claude/hooks/pm-guard-bypass.sh tells how one was lost.
+# test; the header of .claude/hooks/ss-guard-bypass.sh tells how one was lost.
 # Its call sites, as wired:
 #   1. .github/workflows/ci.yml (`short` job), on every pull request and push
 #      to main. FIRES.
@@ -91,7 +91,7 @@ if [ "${1:-}" = "--self-test" ]; then
     local repo="$tmp/case$n"
     mkdir -p "$repo/.githooks" "$repo/.claude/hooks" "$repo/04_tools"
     if ! { cp "$src/.githooks/pre-commit" "$repo/.githooks/" &&
-           cp "$src/.claude/hooks/pm-check-voice.sh" "$repo/.claude/hooks/" &&
+           cp "$src/.claude/hooks/ss-check-voice.sh" "$repo/.claude/hooks/" &&
            cp "$src/04_tools/voice_lint.py" "$src/04_tools/voice_exempt.txt" \
               "$repo/04_tools/" &&
            chmod +x "$repo/.githooks/pre-commit"; } 2>/dev/null; then
@@ -173,7 +173,7 @@ if [ "${1:-}" = "--self-test" ]; then
 fi
 
 REPO_ROOT="$(git rev-parse --show-toplevel)"
-VOICE_HOOK="$REPO_ROOT/.claude/hooks/pm-check-voice.sh"
+VOICE_HOOK="$REPO_ROOT/.claude/hooks/ss-check-voice.sh"
 
 staged="$(git diff --cached --name-only --diff-filter=ACM)"
 [ -z "$staged" ] && exit 0
@@ -215,7 +215,7 @@ if [ -r "$VOICE_HOOK" ]; then
     voice_out="$(bash "$VOICE_HOOK" "${prose[@]}" 2>&1)"
     voice_status=$?
     if [ -n "$voice_out" ]; then
-      # Exit 1 blocks. pm-check-voice.sh returns it only for a real FAIL
+      # Exit 1 blocks. ss-check-voice.sh returns it only for a real FAIL
       # finding, never for a crash. Everything else is advisory.
       if [ "$voice_status" -eq 1 ]; then
         blocked=1
@@ -258,9 +258,9 @@ if [ -r "$VOICE_HOOK" ]; then
       fi
       # The gate's own notices, such as a could-not-verify after a crash. It
       # fails open, so without this line the skip would be silent.
-      if grep -q '^pm-check-voice: ' <<<"$voice_out"; then
+      if grep -q '^ss-check-voice: ' <<<"$voice_out"; then
         warned=1
-        printf '%s\n' "$voice_out" | grep '^pm-check-voice: ' >&2
+        printf '%s\n' "$voice_out" | grep '^ss-check-voice: ' >&2
       fi
     fi
   fi
@@ -272,7 +272,7 @@ fi
 # A broken gate is worse than no gate, so if a gate changed, prove it still
 # passes its own self-test before the change can land.
 if grep -qE "^\.claude/hooks/|^04_tools/voice_exempt\.txt" <<<"$staged"; then
-  for shell_gate in pm-check-voice.sh pm-guard-bypass.sh; do
+  for shell_gate in ss-check-voice.sh ss-guard-bypass.sh; do
     script="$REPO_ROOT/.claude/hooks/$shell_gate"
     [ -r "$script" ] || continue
     if ! out="$(bash "$script" --self-test 2>&1)"; then
@@ -294,7 +294,7 @@ fi
 # can break from either end: on 2026-10-08 a regrade in voice_lint.py alone
 # would have let a FAIL through this hook unblocked and unprinted. It needs
 # python3 for the lint, so without one it is skipped like the tools below.
-if grep -qE '^\.githooks/|^\.claude/hooks/pm-check-voice\.sh$|^04_tools/voice_(lint\.py|exempt\.txt)$' <<<"$staged" \
+if grep -qE '^\.githooks/|^\.claude/hooks/ss-check-voice\.sh$|^04_tools/voice_(lint\.py|exempt\.txt)$' <<<"$staged" \
     && command -v python3 >/dev/null 2>&1; then
   if ! out="$(bash "$REPO_ROOT/.githooks/pre-commit" --self-test 2>&1)"; then
     blocked=1
