@@ -3,180 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Satellite Sling | Open-Source Propellantless Launch Blueprint</title>
+  <title>Satellite Sling | Interactive 3D Explorer</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23001970'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23886AFF'/%3E%3C/svg%3E">
-  <meta name="description" content="Satellite Sling is Fluxon Ridge's open-source community blueprint for propellantless and ultra-low-fuel launch across three modular tiers.">
-  <style>
-    :root {
-      --navy: #001970;
-      --navy-soft: #1E3385;
-      --ground: #F6F7FB;
-      --surface: #FFFFFF;
-      --border: #D2DAEA;
-      --granite: #545B6B;
-      --alpenglow-deep: #C43C1C;
-      --violet-deep: #5636D6;
-      --gold-deep: #8A6212;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: var(--ground);
-      color: var(--navy);
-      line-height: 1.55;
-      min-height: 100vh;
-      display: grid;
-      grid-template-rows: auto 1fr auto;
-    }
-    header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 1.1rem 1.5rem;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    header h1 { margin: 0; font-size: 1.25rem; }
-    .sub { margin: 0.15rem 0 0; font-size: 0.85rem; color: var(--granite); }
-    nav { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    nav a {
-      text-decoration: none;
-      color: var(--navy);
-      background: var(--ground);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.42rem 0.8rem;
-      font-size: 0.85rem;
-      font-weight: 600;
-    }
-    nav a.primary {
-      background: var(--alpenglow-deep);
-      border-color: var(--alpenglow-deep);
-      color: var(--surface);
-    }
-    main {
-      max-width: 980px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 2rem 1.5rem 2.5rem;
-    }
-    .hero {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.75rem;
-      box-shadow: 0 10px 28px rgba(0, 25, 112, 0.08);
-    }
-    .eyebrow {
-      margin: 0 0 0.4rem;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--violet-deep);
-    }
-    .hero h2 { margin: 0 0 0.6rem; font-size: 1.75rem; line-height: 1.2; }
-    .hero p { margin: 0; color: var(--granite); max-width: 68ch; }
-    .grid {
-      margin-top: 1.5rem;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 1rem;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.2rem;
-    }
-    .badge {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      border-radius: 999px;
-      padding: 0.2rem 0.65rem;
-      margin-bottom: 0.55rem;
-      background: var(--ground);
-      border: 1px solid var(--border);
-    }
-    .b1 { color: var(--gold-deep); }
-    .b2 { color: var(--alpenglow-deep); }
-    .b3 { color: var(--violet-deep); }
-    .card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
-    .card p { margin: 0; font-size: 0.9rem; color: var(--granite); }
-    .notice {
-      margin-top: 1.5rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--navy);
-      border-radius: 10px;
-      padding: 1rem 1.2rem;
-      font-size: 0.9rem;
-      color: var(--granite);
-    }
-    .notice strong { color: var(--navy); }
-    footer {
-      background: var(--surface);
-      border-top: 1px solid var(--border);
-      text-align: center;
-      padding: 1rem 1.5rem;
-      font-size: 0.85rem;
-      color: var(--granite);
-    }
-  </style>
+  <meta name="description" content="Explore the open-source Satellite Sling blueprint across Suborbital Test Sling, Mountain Mass Driver, and Orbital Skyhook Catcher tiers.">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <header>
-    <div>
-      <h1>Satellite Sling</h1>
-      <p class="sub">Fluxon Ridge open-source launch blueprint (3D Explorer preview)</p>
+  <header class="topbar">
+    <div class="brand">
+      <div class="crest" aria-hidden="true"></div>
+      <div>
+        <h1>Satellite Sling</h1>
+        <p class="subtitle">Fluxon Ridge · Cargo-only (~200 g) · Speculative orbital launch blueprint</p>
+      </div>
     </div>
-    <nav aria-label="Primary links">
-      <a href="https://github.com/Colorado-Startups/satellite-sling">GitHub</a>
-      <a href="https://github.com/orgs/Colorado-Startups/projects/72">Project Board</a>
-      <a href="https://github.com/Colorado-Startups/satellite-sling/wiki">Wiki</a>
-      <a href="https://github.com/Colorado-Startups/satellite-sling/discussions" class="primary">Discussions</a>
+
+    <nav class="tier-switcher" aria-label="Launch architecture tier selector" role="tablist">
+      <button type="button" class="tab active" role="tab" aria-selected="true" data-tier="suborbital">Suborbital Test Sling</button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-tier="mountain">Mountain Mass Driver</button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-tier="skyhook">Orbital Skyhook Catcher</button>
     </nav>
+
+    <div class="top-links">
+      <a href="https://github.com/Colorado-Startups/satellite-sling" class="link-btn">GitHub</a>
+      <a href="https://github.com/Colorado-Startups/satellite-sling/wiki" class="link-btn">Wiki</a>
+      <a href="https://github.com/Colorado-Startups/satellite-sling/discussions" class="link-btn accent">Join</a>
+    </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <p class="eyebrow">CC0 1.0 Planning Blueprint · Zero-CDN Preview</p>
-      <h2>Three modular tiers toward propellantless orbital cargo launch</h2>
-      <p>
-        Satellite Sling pairs electromagnetic acceleration, Earth's eastward rotation, and long-horizon momentum exchange across three strictly separated engineering clocks. The interactive Three.js 3D Explorer (vendored MIT Three.js 0.170.0) is queued on Project Board #72.
-      </p>
+  <main class="workspace">
+    <section class="viewport-wrap" aria-label="Interactive 3D Satellite Sling viewport">
+      <canvas id="scene-canvas" tabindex="0" aria-label="3D model canvas. Drag to rotate, scroll to zoom, or click subsystems to inspect challenges."></canvas>
+
+      <div class="hud-top">
+        <span id="tier-badge" class="badge">Tier 1: Suborbital Test Sling · Mach 3 to 9 goal</span>
+        <span id="clock-badge" class="badge badge-clock">Clock 1/2 (2026 to 2028) -> Clock 3a</span>
+      </div>
+
+      <div class="controls-bar" role="region" aria-label="3D viewer controls">
+        <label class="slider-group" for="explode-range">
+          <span>Explode</span>
+          <input id="explode-range" type="range" min="0" max="100" value="16" aria-label="Exploded assembly amount">
+          <span id="explode-value" class="mono">16%</span>
+        </label>
+        <button type="button" id="toggle-pulses" class="ctrl-btn" aria-pressed="true">Pulses: On</button>
+        <button type="button" id="reset-camera" class="ctrl-btn">Reset view</button>
+      </div>
     </section>
 
-    <section class="grid" aria-label="Satellite Sling architecture tiers">
-      <article class="card">
-        <span class="badge b1">Tier 1 · Clock 1/2 to 3a</span>
-        <h3>Suborbital Test Sling</h3>
-        <p>Modular evacuated linear electromagnetic rail validating vacuum-muzzle seals, high-g electronics survivability, and repeatable coil timing before orbital velocities.</p>
-      </article>
-      <article class="card">
-        <span class="badge b2">Tier 2 · Clock 3a (2030s to 2040s)</span>
-        <h3>Mountain Orbital Mass Driver</h3>
-        <p>Speculative ~10 mi (16.3 km) tunnel exiting at 12,000 to 14,000 ft, targeting ~200 g to ~8 km/s eastward with an ablative aeroshell and onboard apogee kick thruster.</p>
-      </article>
-      <article class="card">
-        <span class="badge b3">Tier 3 · Clock 3b (15 to 20+ yr)</span>
-        <h3>Orbital Skyhook Catcher</h3>
-        <p>Rotating momentum-exchange and electrodynamic-reboost (MXER) tether in LEO catching slower suborbital payloads to cut heating, muzzle shock, and circularization propellant.</p>
-      </article>
-    </section>
+    <aside class="sidebar" aria-label="Subsystems and open engineering challenges">
+      <section class="panel">
+        <h2>Click a subsystem</h2>
+        <p class="hint">Highlight any layer inside the 3D assembly to inspect its engineering clock, baseline target, and linked challenge.</p>
+        <div id="subsystem-list" class="sub-list"></div>
+      </section>
 
-    <div class="notice">
-      <strong>Honesty and sacred-land guardrails:</strong> Orbital launch via mass driver is a speculative venture thesis, not a sited construction proposal. Pikes Peak (Tava Kaa-vi, sacred to the Ute people) and Blanca Peak (Sisnaajini, sacred to the Navajo) are never depicted or proposed as launcher sites.
-    </div>
+      <section class="panel detail-panel" id="detail-panel" aria-live="polite">
+        <p class="eyebrow" id="detail-clock">Clock 1/2 -> Clock 3a / 3b</p>
+        <h2 id="detail-title">3-Tier Cargo Launch Blueprint</h2>
+        <p id="detail-body">Every tier stays cargo-only (~200 g) and requires an onboard apogee kick thruster (Tier 2) or orbital MXER skyhook (Tier 3) to circularize. All ridge geometry is strictly abstract: Pikes Peak (Tava Kaa-vi) and Blanca Peak (Sisnaajini) are never depicted or proposed as launcher sites.</p>
+        <dl class="metrics" id="detail-metrics">
+          <div><dt>Target metric</dt><dd id="detail-goal">~16.3 km at ~200 g</dd></div>
+          <div><dt>Challenge</dt><dd id="detail-challenge">CH-01 to CH-10</dd></div>
+        </dl>
+        <a id="detail-link" class="detail-cta" href="https://github.com/Colorado-Startups/satellite-sling/tree/main/02_challenges">View challenge spec</a>
+      </section>
+    </aside>
   </main>
 
-  <footer>
+  <footer class="footer">
     <div>a Colorado Startups project</div>
     <div>A joint effort with Colorado Compute</div>
   </footer>
+
+  <script type="module" src="./app.js"></script>
 </body>
 </html>

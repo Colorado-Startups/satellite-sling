@@ -18,7 +18,7 @@ flowchart LR
 | **GitHub Discussions** | [Discussions](https://github.com/Colorado-Startups/satellite-sling/discussions) | Architecture debates, dated global research watch, Q&A, and CAD/3D showcases (`#1`-`#4`) |
 | **GitHub Issues** | [Issues](https://github.com/Colorado-Startups/satellite-sling/issues) | Bounded bugs, smoke tests, fact corrections, and quick fixes (off-board) |
 | **Wiki** | [Wiki](https://github.com/Colorado-Startups/satellite-sling/wiki) | Onboarding, 3-tier architecture, dated research atlas, and challenge summary |
-| **Preview Explorer** | [colorado-startups.github.io/satellite-sling](https://colorado-startups.github.io/satellite-sling/) | Zero-CDN landing preview (full Three.js 3D explorer queued on Board #72) |
+| **3D Explorer** | [colorado-startups.github.io/satellite-sling](https://colorado-startups.github.io/satellite-sling/) | Live zero-CDN 3-tier Three.js `0.170.0` explorer (MIT vendored) |
 | **Home Region Repo** | [Colorado-Startups/fluxon-ridge](https://github.com/Colorado-Startups/fluxon-ridge) | Fluxon Ridge ([`fluxon-ridge.coloradostartups.org`](https://fluxon-ridge.coloradostartups.org)) doctrine, claims register, and estimates (`Q-01`-`Q-05`) |
 
 ## Three Clocks (honesty first)
@@ -40,20 +40,32 @@ We keep what operates today strictly separate from what is piloting now and what
 - **Wilderness and park exclusions:** respect National Park (`S-18`) and federal wilderness designations (`S-03`, `S-09`) documented in `Colorado-Startups/fluxon-ridge`.
 - **Single source of claims:** cross-link `Colorado-Startups/fluxon-ridge` doctrine, claims register, and estimates rather than duplicating conflicting numbers.
 
-## 10 open grand challenges (queued on Board #72)
+## Repository map
+
+| Folder | Contents |
+| --- | --- |
+| [`00_project_system/`](00_project_system/) | Master plan, task protocol, and work ledger |
+| [`01_vision/`](01_vision/) | 3-tier architecture, Three-Clock roadmap, dated research atlas, and fiction-only sci-fi archive |
+| [`02_challenges/`](02_challenges/) | 10 open grand challenge specifications (`CH-01` to `CH-10`) with dependency graph |
+| [`03_hardware/`](03_hardware/) | Parametric `build123d` mechanical CAD starter and stdlib astrodynamics/maglev baseline simulator |
+| [`04_tools/`](04_tools/) | Voice linter, repo integrity, navy ink-floor, provenance, and footer checks |
+| [`05_3d_vision/`](05_3d_vision/) | Procedural headless Blender 4.x scene script and provenance registry |
+| [`viewer/`](viewer/) | Zero-CDN interactive 3-tier Three.js explorer deployed to GitHub Pages |
+
+## 10 open grand challenges (`02_challenges/`)
 
 | ID | Challenge | Target Tier |
 | --- | --- | --- |
-| `CH-01` | High-g hardened satellites and avionics (`~200 g` to `1,000+ g`) | Tier 1 & Tier 2 |
-| `CH-02` | Vacuum muzzle seal and plasma window scaling | Tier 1 & Tier 2 |
-| `CH-03` | Hypersonic aeroshell heating and sabot separation (`~Mach 25` exit) | Tier 2 |
-| `CH-04` | GW-scale pulsed power and superconducting linear motors | Tier 1 & Tier 2 |
-| `CH-05` | Orbital circularization and apogee kick delta-v budget | Tier 2 |
-| `CH-06` | Orbital skyhook MXER tether dynamics and electrodynamic reboost | Tier 3 |
-| `CH-07` | Reliability nines, abort safety, and FAA Part 450/420 path | All Tiers |
-| `CH-08` | Acoustic sonic boom corridors and airspace safety | Tier 1 & Tier 2 |
-| `CH-09` | Siting geology, coastal-first proving path, and sacred-land exclusions | Tier 2 |
-| `CH-10` | Open CFD/astrodynamics bridge and subscale testbed | All Tiers |
+| [`CH-01`](02_challenges/CH-01_high_g_hardened_satellites.md) | High-g hardened satellites and avionics (`~200 g` to `1,000+ g`) | Tier 1 & Tier 2 |
+| [`CH-02`](02_challenges/CH-02_vacuum_muzzle_and_plasma_window.md) | Vacuum muzzle seal and plasma window scaling | Tier 1 & Tier 2 |
+| [`CH-03`](02_challenges/CH-03_hypersonic_aeroshell_and_heating.md) | Hypersonic aeroshell heating and sabot separation (`~Mach 24.5 to 24.7`) | Tier 2 |
+| [`CH-04`](02_challenges/CH-04_pulsed_power_and_maglev_coils.md) | GW-scale pulsed power and superconducting linear motors | Tier 1 & Tier 2 |
+| [`CH-05`](02_challenges/CH-05_orbital_circularization_and_kick_stage.md) | Orbital circularization and apogee kick delta-v budget | Tier 2 |
+| [`CH-06`](02_challenges/CH-06_orbital_skyhook_momentum_exchange.md) | Orbital skyhook MXER tether dynamics and electrodynamic reboost | Tier 3 |
+| [`CH-07`](02_challenges/CH-07_reliability_and_abort_safety.md) | Reliability nines, abort safety, and FAA Part 450/420 path | All Tiers |
+| [`CH-08`](02_challenges/CH-08_acoustic_sonic_boom_and_airspace.md) | Acoustic sonic boom corridors and airspace safety | Tier 1 & Tier 2 |
+| [`CH-09`](02_challenges/CH-09_siting_geology_and_sacred_land.md) | Siting geology, coastal-first proving path, and sacred-land exclusions | Tier 2 |
+| [`CH-10`](02_challenges/CH-10_open_sim_and_subscale_testbed.md) | Open CFD/astrodynamics bridge and subscale testbed | All Tiers |
 
 ## How to join in
 
